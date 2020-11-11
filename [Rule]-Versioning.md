@@ -1,4 +1,4 @@
-관련 이슈 : #2
+관련 이슈 : [#2](https://github.com/hunnit-log/iOS/issues/2)
 
 ## 버저닝 포맷 및 명칭
 > [여기](https://wiserloner.tistory.com/466) 를 참고하였습니다.
